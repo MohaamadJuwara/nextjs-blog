@@ -111,13 +111,15 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
     │   ├── client-theme-toggle.tsx
     │   ├── comments-display.tsx
     │   ├── fonts.ts
+    │   ├── like-button.tsx
     │   ├── login-form.tsx
     │   ├── search.tsx
     │   ├── skeletons.tsx
     │   └── theme-toggle.tsx
+    ├── error.tsx
+    ├── global-error.tsx
     ├── layout.tsx
-    ├── like-button.js
-    ├── like-button.tsx
+    ├── not-found.tsx
     └── page.tsx
 ├── lib/
     ├── actions.ts
@@ -230,6 +232,14 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 - `ProductsPage()` (exported)
 
+### app/error.tsx
+
+- `Error()` (exported)
+
+### app/global-error.tsx
+
+- `GlobalError()` (exported)
+
 ### app/layout.tsx
 
 - `RootLayout()` (exported)
@@ -261,9 +271,9 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 - `generateYAxis()` (exported)
 - `generatePagination()` (exported)
 
-### app/like-button.js
+### app/not-found.tsx
 
-- `LikeButton()` (exported)
+- `NotFound()` (exported)
 
 ### app/page.tsx
 
@@ -351,6 +361,10 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 ### app/ui/invoices/table.tsx
 
 - `InvoicesTable()` (exported)
+
+### app/ui/like-button.tsx
+
+- `LikeButton()` (exported)
 
 ### app/ui/login-form.tsx
 
@@ -550,16 +564,16 @@ curl -X PUT http://localhost:3000/api/users/1 \
 
 ### Recent Changes
 
-- 10/29/2025: Updated `app/ui/login-form.tsx`
-- 10/29/2025: Updated `app/ui/search.tsx`
-- 10/29/2025: Updated `app/ui/skeletons.tsx`
-- 10/29/2025: Updated `app/ui/theme-toggle.tsx`
 - 10/29/2025: Updated `lib/actions.ts`
 - 10/29/2025: Updated `lib/database.ts`
 - 10/29/2025: Updated `scripts/git-hooks.js`
 - 10/29/2025: Updated `scripts/readme-monitor.js`
 - 10/29/2025: Updated `app/api/users/[id]/route.ts`
 - 10/29/2025: Updated `app/api/users/route.ts`
+- 11/3/2025: Updated `app/error.tsx`
+- 11/3/2025: Updated `app/global-error.tsx`
+- 11/3/2025: Updated `app/not-found.tsx`
+- 11/3/2025: Updated `app/ui/like-button.tsx`
 
-_Last updated: 2025-10-30_
+_Last updated: 2025-11-03_
 

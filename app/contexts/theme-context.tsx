@@ -13,10 +13,14 @@ interface ThemeContextType {
 const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
+  // Safe default during SSR/build time
   const [theme, setTheme] = useState<Theme>('light');
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
+    // Only run in browser
+    if (typeof window === 'undefined') return;
+    
     setMounted(true);
     // Get theme from localStorage or default to light
     const savedTheme = localStorage.getItem('theme') as Theme;
@@ -26,12 +30,13 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   useEffect(() => {
-    if (mounted) {
-      localStorage.setItem('theme', theme);
-      // Apply theme to document
-      if (typeof document !== 'undefined') {
-        document.documentElement.setAttribute('data-theme', theme);
-      }
+    // Only run in browser after mount
+    if (!mounted || typeof window === 'undefined') return;
+    
+    localStorage.setItem('theme', theme);
+    // Apply theme to document
+    if (typeof document !== 'undefined') {
+      document.documentElement.setAttribute('data-theme', theme);
     }
   }, [theme, mounted]);
 

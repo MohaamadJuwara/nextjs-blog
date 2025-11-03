@@ -6,6 +6,7 @@ import { ClientThemeToggle } from './ui/client-theme-toggle';
 import { CommentsDisplay } from './ui/comments-display';
 import styles from './ui/home.module.css';
 import { neon } from '@neondatabase/serverless';
+import '../main.css'
 
 export default function Page() {
   async function create(formData: FormData) {
@@ -40,11 +41,11 @@ export default function Page() {
 
   return (
     <main className="flex min-h-screen flex-col p-6">
-     
+     <section >
       {/* Navigation Bar */}
       <nav className="flex items-center mb-6 px-4 bg-blue-50">
         <Link href="/" className="hover:opacity-80 transition-opacity">
-          <AcmeLogo /> 
+          <AcmeLogo  /> 
         </Link>
         <div className="hidden md:flex items-center space-x-10 ml-8">
           <Link href="/services" className="text-gray-700 font-bold hover:text-blue-600 transition-colors">
@@ -70,41 +71,44 @@ export default function Page() {
         </div>
       </nav>
 
-      
-      
+      </section>
+      <section className="logo‑carousel">
       <div className="mt-4 flex grow flex-col gap-4 md:flex-row">
-        <div className="flex flex-col justify-center gap-6 rounded-lg bg-gray-50 px-6 py-10 md:w-2/5 md:px-20">
-          <p className={`text-xl text-gray-800 md:text-3xl md:leading-normal`}>
-            <strong>Empower your business with Juwara Solutions.</strong> We build smart, reliable software.{' '}
-            <a href="https://nextjs.org/learn/" className="text-blue-500">
-            Juwara Solutions creates smart, reliable websites and apps that help your business grow. From automation and performance optimization to custom digital experiences,
-            </a>
-            we provide the tools and technology to help you stand out and scale with confidence—whether you’re just starting or expanding.
-          </p>
-          <Link
-            href="/dashboard"
-            className="flex items-center gap-5 self-start rounded-lg bg-blue-500 px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-blue-400 md:text-base"
-          >
-            <span>Go to Dashboard</span> <ArrowRightIcon className="w-5 md:w-6" />
-          </Link>
-        </div>
-        <div className="flex items-center justify-center p-6 md:w-3/5 md:px-28 md:py-12">
+        
+      
           <Image
-            src="/hero-desktop.png"
+            src="/Homepage.png"
             width={1000}
-            height={760}
-            className="hidden md:block"
+            height={400}
+            className="hidden md:block w-full h-[600px]"
             alt="Screenshots of the dashboard project showing desktop version"
           />
           <Image
-            src="/hero-mobile.png"
+            src="/Homepage.png"
             width={560}
             height={620}
-            className="block md:hidden"
+            className="block md:hidden w-full h-auto"
             alt="Screenshot of the dashboard project showing mobile version"
           />
-        </div>
+      
       </div>
+      </section>
+
+      <section className="logo-carousel">
+        <div className="logo-track">
+          <Image src="/juwaralogo.png" alt="Customer 1" width={100} height={100} />
+          <Image src="/hero-desktop.png" alt="Customer 2" width={100} height={100} />
+          <Image src="/juwaralogo.png" alt="Customer 3" width={100} height={100} />
+
+          {/* Duplicate the set for seamless continuous loop */}
+          <Image src="/juwaralogo.png" alt="Customer 1" width={100} height={100} />
+          <Image src="/hero-desktop.png" alt="Customer 2" width={100} height={100} />
+          <Image src="/juwaralogo.png" alt="Customer 3" width={100} height={100} />
+        </div>
+      </section>
+
+
+      
 
       {/* FAQ Section */}
       <div className="mt-12 mb-8">

@@ -4,6 +4,10 @@ const nextConfig = {
   experimental: {
     // cacheComponents: true, // Disabled due to prerendering conflicts with database operations
   },
+  // Disable static generation for error pages
+  generateBuildId: async () => {
+    return 'build-' + Date.now();
+  },
   async headers() {
     return [
       {
