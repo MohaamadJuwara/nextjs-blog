@@ -1,9 +1,5 @@
 import { neon } from '@neondatabase/serverless';
 import {
-  CustomerField,
-  CustomersTableType,
-  InvoiceForm,
-  InvoicesTable,
   LatestInvoiceRaw,
   Revenue,
 } from './definitions';
@@ -24,7 +20,7 @@ export async function fetchRevenue(): Promise<Revenue[]> {
     try {
       const data = await sql`SELECT * FROM revenue ORDER BY month`;
       return data as Revenue[];
-    } catch (tableError) {
+    } catch (_tableError) {
       // Create revenue table with sample data
       await sql`
         CREATE TABLE IF NOT EXISTS revenue (
@@ -81,7 +77,7 @@ export async function fetchLatestInvoices(): Promise<LatestInvoiceRaw[]> {
     // Update the existing invoices table to include date column if it doesn't exist
     try {
       await sql`ALTER TABLE invoices ADD COLUMN IF NOT EXISTS date DATE DEFAULT CURRENT_DATE`;
-    } catch (alterError) {
+    } catch (_alterError) {
       // Column might already exist, ignore error
     }
     

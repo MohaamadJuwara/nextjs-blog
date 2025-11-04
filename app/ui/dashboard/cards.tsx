@@ -1,4 +1,4 @@
-import { ArrowUpIcon, ArrowDownIcon } from '@heroicons/react/24/outline';
+import { ArrowUpIcon } from '@heroicons/react/24/outline';
 import { fetchCardData } from '../../lib/data';
 
 interface CardProps {

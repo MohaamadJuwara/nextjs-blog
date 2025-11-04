@@ -1,15 +1,14 @@
 import { Suspense } from 'react';
+import type { ReactNode } from 'react';
 import { NavLinks } from '../ui/dashboard/nav-links';
 import AcmeLogo from '../ui/acme-logo';
 import { PowerIcon } from '@heroicons/react/24/outline';
 import '../globals.css';
-import { inter } from '../ui/fonts';
 import { ClientThemeToggle } from '../ui/client-theme-toggle';
-import SideNav from '../ui/dashboard/sidenav';
 
 
 export const experimental_ppr = true;
-export default function Layout({ children }: { children: React.ReactNode }) {
+export default function Layout({ children }: { children: ReactNode }) {
   return (
     <div className="flex h-screen flex-col md:flex-row md:overflow-hidden">
       <div className="w-full flex-none md:w-64">

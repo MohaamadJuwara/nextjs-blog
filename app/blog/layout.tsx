@@ -1,7 +1,9 @@
+import type { ReactNode } from 'react';
+
 export default function BlogLayout({
   children,
 }: {
-  children: React.ReactNode
+  children: ReactNode
 }) {
   return <section>{children}</section>
 }

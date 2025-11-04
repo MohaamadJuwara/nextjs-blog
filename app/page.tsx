@@ -1,10 +1,8 @@
 import AcmeLogo from './ui/acme-logo';
-import { ArrowRightIcon } from '@heroicons/react/24/outline';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ClientThemeToggle } from './ui/client-theme-toggle';
 import { CommentsDisplay } from './ui/comments-display';
-import styles from './ui/home.module.css';
 import { neon } from '@neondatabase/serverless';
 import '../main.css'
 

@@ -2,14 +2,8 @@
 import { Suspense } from 'react';
 import { CardSkeleton } from '../../ui/skeletons';
 import { Card } from '../../ui/dashboard/cards';
-import pagination from '../../ui/invoices/pagination';
-import {lusitana} from '../../ui/fonts';
-import Search from '../../ui/search';
-import Table from '../../ui/invoices/table';
-import { CreateInvoice } from '../../ui/invoices/buttons';
 import InvoicesTableWrapper from './invoices-table';
 import { 
-  DocumentTextIcon, 
   PlusIcon, 
   MagnifyingGlassIcon,
   FunnelIcon 

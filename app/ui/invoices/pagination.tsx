@@ -3,9 +3,8 @@
 import { ArrowLeftIcon, ArrowRightIcon } from '@heroicons/react/24/outline';
 import clsx from 'clsx';
 import Link from 'next/link';
-import { generatePagination } from '../../lib/utils';
 
-export default function Pagination({ totalPages }: { totalPages: number }) {
+export default function Pagination({ totalPages: _totalPages }: { totalPages: number }) {
   // NOTE: Uncomment this code in Chapter 11
 
   // const allPages = generatePagination(currentPage, totalPages);
@@ -52,7 +51,7 @@ export default function Pagination({ totalPages }: { totalPages: number }) {
   );
 }
 
-function PaginationNumber({
+function _PaginationNumber({
   page,
   href,
   isActive,
@@ -83,7 +82,7 @@ function PaginationNumber({
   );
 }
 
-function PaginationArrow({
+function _PaginationArrow({
   href,
   direction,
   isDisabled,

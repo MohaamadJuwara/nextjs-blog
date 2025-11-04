@@ -1,7 +1,7 @@
 import { Suspense } from 'react';
 import { CardSkeleton } from '../../ui/skeletons';
 import { Card } from '../../ui/dashboard/cards';
-import { UserGroupIcon, UserPlusIcon, UserMinusIcon, CurrencyDollarIcon } from '@heroicons/react/24/outline';
+import { UserGroupIcon, UserPlusIcon, CurrencyDollarIcon } from '@heroicons/react/24/outline';
 
 export default function CustomersPage() {
   return (

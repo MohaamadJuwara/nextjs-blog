@@ -17,7 +17,7 @@ const userSchema = z.object({
 });
 
 // GET /api/users - Get all users
-export async function GET(request: NextRequest) {
+export async function GET(_request: NextRequest) {
   try {
     const users = await getAllUsers();
     return NextResponse.json({ users });
@@ -116,7 +116,7 @@ export async function POST(request: NextRequest) {
 }
 
 // Initialize users table (optional endpoint)
-export async function PUT(request: NextRequest) {
+export async function PUT(_request: NextRequest) {
   try {
     await createUsersTable();
     return NextResponse.json({ message: 'Users table initialized successfully' });

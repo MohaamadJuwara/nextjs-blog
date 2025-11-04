@@ -1,10 +1,13 @@
 'use client';
 
+// Force dynamic rendering - skip static generation
+export const dynamic = 'force-dynamic';
+
 export default function GlobalError({
-  error,
+  _error,
   reset,
 }: {
-  error: Error & { digest?: string };
+  _error: Error & { digest?: string };
   reset: () => void;
 }) {
   return (

@@ -7,7 +7,6 @@
 
 const fs = require('fs');
 const path = require('path');
-const { execSync } = require('child_process');
 
 const PROJECT_ROOT = path.resolve(__dirname, '..');
 const GIT_HOOKS_DIR = path.join(PROJECT_ROOT, '.git', 'hooks');

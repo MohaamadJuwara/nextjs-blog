@@ -8,7 +8,6 @@
 const fs = require('fs');
 const path = require('path');
 const chokidar = require('chokidar');
-const { execSync } = require('child_process');
 
 const PROJECT_ROOT = path.resolve(__dirname, '..');
 const README_PATH = path.join(PROJECT_ROOT, 'README.md');
@@ -54,7 +53,6 @@ function saveChanges(changes) {
 // Extract functions from code file
 function extractFunctions(filePath, content) {
   const functions = [];
-  const lines = content.split('\n');
   
   // Match exported functions (named, default, arrow functions)
   const patterns = [
@@ -110,8 +108,8 @@ function analyzeFile(filePath) {
       size: content.length,
       lines: content.split('\n').length,
     };
-  } catch (e) {
-    console.warn(`Error analyzing ${filePath}:`, e.message);
+  } catch (_e) {
+    console.warn(`Error analyzing ${filePath}:`, _e.message);
     return null;
   }
 }
@@ -195,7 +193,7 @@ function updateSection(readme, heading, content) {
     const sectionEnd = nextHeadingMatch ? nextHeadingMatch.index : afterHeading.length;
     
     const before = readme.substring(0, headingIndex);
-    const sectionContent = afterHeading.substring(0, sectionEnd);
+    const _sectionContent = afterHeading.substring(0, sectionEnd);
     const after = afterHeading.substring(sectionEnd);
     
     // Remove existing content but keep the heading
@@ -401,7 +399,7 @@ function getAllCodeFiles() {
           files.push(fullPath);
         }
       });
-    } catch (e) {
+    } catch (_e) {
       // Ignore permission errors
     }
   }

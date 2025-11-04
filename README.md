@@ -235,14 +235,17 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 ### app/error.tsx
 
 - `Error()` (exported)
+- `dynamic()` (exported)
 
 ### app/global-error.tsx
 
 - `GlobalError()` (exported)
+- `dynamic()` (exported)
 
 ### app/layout.tsx
 
 - `RootLayout()` (exported)
+- `dynamic()` (exported)
 
 ### app/lib/data.ts
 
@@ -351,8 +354,8 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 ### app/ui/invoices/pagination.tsx
 
 - `Pagination()` (exported)
-- `PaginationNumber()` 
-- `PaginationArrow()` 
+- `_PaginationNumber()` 
+- `_PaginationArrow()` 
 
 ### app/ui/invoices/status.tsx
 
@@ -459,13 +462,20 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 ### Development Dependencies
 
+- `@eslint/compat`
+- `@eslint/eslintrc`
 - `@types/bcrypt`
 - `@types/css-modules`
 - `@types/node`
 - `@types/react`
 - `@types/react-dom`
+- `@typescript-eslint/eslint-plugin`
+- `@typescript-eslint/parser`
 - `chokidar`
 - `eslint`
+- `eslint-config-next`
+- `eslint-plugin-jsx-a11y`
+- `globals`
 - `typescript`
 
 ## API Documentation

@@ -2,7 +2,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { neon } from '@neondatabase/serverless';
 
-export async function POST(request: NextRequest) {
+export async function POST(_request: NextRequest) {
   try {
     const sql = neon(`${process.env.DATABASE_URL}`);
     
@@ -52,7 +52,7 @@ export async function POST(request: NextRequest) {
   }
 }
 
-export async function GET(request: NextRequest) {
+export async function GET(_request: NextRequest) {
   try {
     const sql = neon(`${process.env.DATABASE_URL}`);
     

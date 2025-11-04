@@ -2,6 +2,9 @@
 
 import { useEffect } from 'react';
 
+// Force dynamic rendering - skip static generation
+export const dynamic = 'force-dynamic';
+
 export default function Error({
   error,
   reset,

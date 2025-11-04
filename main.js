@@ -49,7 +49,7 @@ app.prepare().then(() => {
         try {
           const { execSync } = require('child_process');
           execSync(`lsof -ti:${port} | xargs kill -9 2>/dev/null || true`);
-        } catch (err) {
+        } catch (_err) {
           // Ignore errors if port is not in use
         }
       }

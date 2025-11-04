@@ -54,7 +54,7 @@ export async function POST(request: NextRequest) {
 }
 
 // Initialize database table (optional endpoint)
-export async function PUT(request: NextRequest) {
+export async function PUT(_request: NextRequest) {
   try {
     await createCommentsTable();
     return NextResponse.json({ message: 'Comments table initialized successfully' });

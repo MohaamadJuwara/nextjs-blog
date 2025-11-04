@@ -8,6 +8,8 @@ const nextConfig = {
   generateBuildId: async () => {
     return 'build-' + Date.now();
   },
+  // Skip static optimization for error pages
+  output: 'standalone',
   async headers() {
     return [
       {
