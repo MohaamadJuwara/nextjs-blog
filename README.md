@@ -446,6 +446,7 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 - `@tailwindcss/forms`
 - `autoprefixer`
 - `bcrypt`
+- `bootstrap`
 - `clsx`
 - `glob`
 - `next`
