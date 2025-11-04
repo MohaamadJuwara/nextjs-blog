@@ -250,20 +250,6 @@ body {
   overflow: hidden;
   width: 100%;
   position: relative;
-  mask-image: linear-gradient(
-    to right,
-    transparent,
-    black 10%,
-    black 90%,
-    transparent
-  );
-  -webkit-mask-image: linear-gradient(
-    to right,
-    transparent,
-    black 10%,
-    black 90%,
-    transparent
-  );
 }
 
 .logo-track {
@@ -272,21 +258,27 @@ body {
   white-space: nowrap;
   flex-wrap: nowrap;
   width: fit-content;
-  /* The key: animate the track movement from right to left */
-  animation: scrollLeft 20s linear infinite;
+  /* Continuous seamless animation - NEVER breaks or resets */
+  animation: scrollLeft 25s linear infinite;
   will-change: transform;
+  gap: 4rem;
+  /* Force hardware acceleration for smooth rendering */
+  backface-visibility: hidden;
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
 }
 
 .logo-track > * {
   height: 50px !important;
   width: auto !important;
   flex-shrink: 0 !important;
-  margin: 0 3rem !important;
+  margin: 0 !important;
   object-fit: contain;
   display: block;
 }
 
-/* Keyframes - scrolls from right to left (negative translateX) */
+/* Seamless infinite scroll - moves exactly 50% (since we have 2 identical sets) */
+/* When it loops back, duplicates are in exact same position = NO VISIBLE RESET */
 @keyframes scrollLeft {
   0% {
     transform: translateX(0);
@@ -296,9 +288,10 @@ body {
   }
 }
 
-.logo-carousel:hover .logo-track {
+/* Optional: Pause on hover (remove if you want it to never stop) */
+/* .logo-carousel:hover .logo-track {
   animation-play-state: paused;
-}
+} */
 
 
 

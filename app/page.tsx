@@ -72,7 +72,7 @@ export default function Page() {
       </nav>
 
       </section>
-      <section className="logo‑carousel">
+     
       <div className="mt-4 flex grow flex-col gap-4 md:flex-row">
         
       
@@ -92,18 +92,28 @@ export default function Page() {
           />
       
       </div>
-      </section>
+    
 
-      <section className="logo-carousel">
-        <div className="logo-track">
+      <section className="logo-carousel bg-slate-100 p-10 rounded-lg mt-10">
+        <div className="logo-track ">
           <Image src="/juwaralogo.png" alt="Customer 1" width={100} height={100} />
           <Image src="/hero-desktop.png" alt="Customer 2" width={100} height={100} />
-          <Image src="/juwaralogo.png" alt="Customer 3" width={100} height={100} />
+          <Image src="/2.png" alt="Customer 3" width={100} height={100} />
+          <Image src="/juwaralogo.png" alt="Customer 4" width={100} height={100} />
+          <Image src="/juwaralogo.png" alt="Customer 5" width={100} height={100} />
+          <Image src="/hero-desktop.png" alt="Customer 6" width={100} height={100} />
+          <Image src="/2.png" alt="Customer 7" width={100} height={100} />
+          <Image src="/juwaralogo.png" alt="Customer 8" width={100} height={100} />
 
           {/* Duplicate the set for seamless continuous loop */}
           <Image src="/juwaralogo.png" alt="Customer 1" width={100} height={100} />
           <Image src="/hero-desktop.png" alt="Customer 2" width={100} height={100} />
-          <Image src="/juwaralogo.png" alt="Customer 3" width={100} height={100} />
+          <Image src="/2.png" alt="Customer 3" width={100} height={100} />
+          <Image src="/juwaralogo.png" alt="Customer 4" width={100} height={100} />
+          <Image src="/juwaralogo.png" alt="Customer 5" width={100} height={100} />
+          <Image src="/hero-desktop.png" alt="Customer 6" width={100} height={100} />
+          <Image src="/2.png" alt="Customer 7" width={100} height={100} />
+          <Image src="/juwaralogo.png" alt="Customer 8" width={100} height={100} />
         </div>
       </section>
 
