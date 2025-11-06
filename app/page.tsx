@@ -62,7 +62,7 @@ export default function Page() {
           <Link href="/about-us" className="text-gray-700 font-bold hover:text-blue-600 transition-colors">
             About Us
           </Link>
-          <Link href="/contact-us" className="text-gray-700 font-bold justify-end hover:text-blue-600 transition-colors">
+          <Link href="/contact" className="text-gray-700 font-bold justify-end hover:text-blue-600 transition-colors">
             Contact Us
           </Link>
         </div>

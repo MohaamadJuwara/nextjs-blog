@@ -39,34 +39,28 @@ export default function BootstrapCarousel() {
   }, []);
 
   return (
-    <div ref={carouselRef} className="w-full" style={{ height: '500px' }}>
-      <div id="carouselExampleDark" className="carousel carousel-dark slide w-full h-full" data-bs-ride="carousel" style={{ height: '500px' }}>
+    <div ref={carouselRef} className="w-full">
+      <div id="carouselExampleDark" className="carousel carousel-dark slide w-full" data-bs-ride="carousel">
         <div className="carousel-indicators">
           <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" className="active" aria-current="true" aria-label="Slide 1"></button>
           <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
           <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
         </div>
-        <div className="carousel-inner w-full h-full">
-          <div className="carousel-item active h-full" data-bs-interval="10000">
-            <Image src="/juwaralogo.png" className="d-block w-100 h-full" alt="Juwara Solutions Logo" width={800} height={500} style={{ objectFit: 'cover', width: '100%', height: '500px' }} />
-            <div className="carousel-caption d-none d-md-block">
-              <h5>Juwara Solutions Logo</h5>
-              <p>Your trusted technology partner.</p>
-            </div>
+        <div className="carousel-inner w-full">
+          <div className="carousel-item active" data-bs-interval="10000">
+            <Image src="/juwaralogo.png" className="d-block w-100" alt="Juwara Solutions Logo" width={800} height={500} style={{ objectFit: 'cover', width: '100%', height: '500px' }} />
+            <h5 className="text-2xl font-bold text-gray-900 mb-2 text-center mt-4">Juwara Solutions Logo</h5>
+            <p className="text-lg text-gray-700 text-center mb-4">Your trusted technology partner.</p>
           </div>
-          <div className="carousel-item h-full" data-bs-interval="2000">
-            <Image src="/hero-desktop.png" className="d-block w-100 h-full" alt="Hero Desktop Image" width={800} height={500} style={{ objectFit: 'cover', width: '100%', height: '500px' }} />
-            <div className="carousel-caption d-none d-md-block">
-              <h5>Hero Desktop Image</h5>
-              <p>Innovative solutions for your business needs.</p>
-            </div>
+          <div className="carousel-item" data-bs-interval="2000">
+            <Image src="/hero-desktop.png" className="d-block w-100" alt="Hero Desktop Image" width={800} height={500} style={{ objectFit: 'cover', width: '100%', height: '500px' }} />
+            <h5 className="text-2xl font-bold text-gray-900 mb-2 text-center mt-4">Hero Desktop Image</h5>
+            <p className="text-lg text-gray-700 text-center mb-4">Innovative solutions for your business needs.</p>
           </div>
-          <div className="carousel-item h-full">
-            <Image src="/2.png" className="d-block w-100 h-full" alt="Project Image" width={800} height={500} style={{ objectFit: 'cover', width: '100%', height: '500px' }} />
-            <div className="carousel-caption d-none d-md-block">
-              <h5>Project Image</h5>
-              <p>Delivering excellence in every project.</p>
-            </div>
+          <div className="carousel-item">
+            <Image src="/2.png" className="d-block w-100" alt="Project Image" width={800} height={500} style={{ objectFit: 'cover', width: '100%', height: '500px' }} />
+            <h5 className="text-2xl font-bold text-gray-900 mb-2 text-center mt-4">Project Image</h5>
+            <p className="text-lg text-gray-700 text-center mb-4">Delivering excellence in every project.</p>
           </div>
         </div>
         <button className="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
