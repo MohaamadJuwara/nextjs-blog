@@ -1,4 +1,5 @@
 import './globals.css';
+import 'bootstrap/dist/css/bootstrap.min.css';
 import { ThemeProvider } from './contexts/theme-context';
 import { inter } from './ui/fonts';
 

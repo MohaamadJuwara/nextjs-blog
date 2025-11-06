@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { ClientThemeToggle } from './ui/client-theme-toggle';
 import { CommentsDisplay } from './ui/comments-display';
+import BootstrapCarousel from './ui/bootstrap-carousel';
 import { neon } from '@neondatabase/serverless';
 import '../main.css'
 
@@ -51,6 +52,12 @@ export default function Page() {
           </Link>
           <Link href="/products" className="text-gray-700 font-bold hover:text-blue-600 transition-colors">
             Projects
+          </Link>
+          <Link href="/products" className="text-gray-700 font-bold hover:text-blue-600 transition-colors">
+            Blog
+          </Link>
+          <Link href="/products" className="text-gray-700 font-bold hover:text-blue-600 transition-colors">
+            News
           </Link>
           <Link href="/about-us" className="text-gray-700 font-bold hover:text-blue-600 transition-colors">
             About Us
@@ -115,32 +122,39 @@ export default function Page() {
         </div>
       </section>
 
-      <div id="carouselExampleIndicators" className="carousel slide">
-        <div className="carousel-indicators">
-          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" className="active" aria-current="true" aria-label="Slide 1"></button>
-          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
-          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      <section className="logo-carousel bg-slate-100 p-10 rounded-lg mt-10">
+        <BootstrapCarousel />
+      </section>
+
+      {/* Contact Call-to-Action Section */}
+      <section className="mt-12 mb-8 bg-slate-100 p-10 rounded-lg">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-3xl font-bold text-gray-900 mb-4">Get In Touch</h2>
+          <p className="text-lg text-gray-600 mb-8">
+            Juwara Solutions is a software development company that provides custom software development, web applications, mobile apps, and digital transformation consulting. We help businesses streamline their operations with smart, reliable technology solutions tailored to their specific needs.
+          </p>
+          <Link
+            href="/contact"
+            className="inline-flex items-center justify-center px-8 py-4 border border-transparent text-lg font-medium rounded-md shadow-lg text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 transition-all transform hover:scale-105"
+          >
+            Contact Us
+            <svg
+              className="ml-2 -mr-1 w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2}
+                d="M9 5l7 7-7 7"
+              />
+            </svg>
+          </Link>
         </div>
-        <div className="carousel-inner">
-          <div className="carousel-item active">
-            <Image src="/juwaralogo.png" className="d-block w-100" alt="Juwara Solutions Logo" width={800} height={600} />
-          </div>
-          <div className="carousel-item">
-            <Image src="/hero-desktop.png" className="d-block w-100" alt="Hero Desktop Image" width={800} height={600} />
-          </div>
-          <div className="carousel-item">
-            <Image src="/2.png" className="d-block w-100" alt="Project Image" width={800} height={600} />
-          </div>
-        </div>
-        <button className="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
-          <span className="carousel-control-prev-icon" aria-hidden="true"></span>
-          <span className="visually-hidden">Previous</span>
-        </button>
-        <button className="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
-          <span className="carousel-control-next-icon" aria-hidden="true"></span>
-          <span className="visually-hidden">Next</span>
-        </button>
-      </div>
+      </section>
       
 
       {/* FAQ Section */}

@@ -62,6 +62,8 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
     │   │   └── page.tsx
     │   ├── layout.tsx
     │   └── page.tsx
+    ├── contact/
+    │   └── page.tsx
     ├── contexts/
     │   └── theme-context.tsx
     ├── dashboard/
@@ -109,6 +111,7 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
     │   │   ├── status.tsx
     │   │   └── table.tsx
     │   ├── acme-logo.tsx
+    │   ├── bootstrap-carousel.tsx
     │   ├── button.tsx
     │   ├── client-theme-toggle.tsx
     │   ├── comments-display.tsx
@@ -188,6 +191,10 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 ### app/blog/page.tsx
 
 - `BlogPage()` (exported)
+
+### app/contact/page.tsx
+
+- `ContactPage()` (exported)
 
 ### app/contexts/theme-context.tsx
 
@@ -296,6 +303,10 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 ### app/ui/acme-logo.tsx
 
 - `AcmeLogo()` (exported)
+
+### app/ui/bootstrap-carousel.tsx
+
+- `BootstrapCarousel()` (exported)
 
 ### app/ui/button.tsx
 
@@ -472,6 +483,7 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 - `@eslint/compat`
 - `@eslint/eslintrc`
 - `@types/bcrypt`
+- `@types/bootstrap`
 - `@types/css-modules`
 - `@types/node`
 - `@types/react`
@@ -581,8 +593,6 @@ curl -X PUT http://localhost:3000/api/users/1 \
 
 ### Recent Changes
 
-- 10/29/2025: Updated `lib/database.ts`
-- 10/29/2025: Updated `scripts/git-hooks.js`
 - 10/29/2025: Updated `scripts/readme-monitor.js`
 - 10/29/2025: Updated `app/api/users/[id]/route.ts`
 - 10/29/2025: Updated `app/api/users/route.ts`
@@ -591,6 +601,8 @@ curl -X PUT http://localhost:3000/api/users/1 \
 - 11/3/2025: Updated `app/not-found.tsx`
 - 11/3/2025: Updated `app/ui/like-button.tsx`
 - 11/5/2025: Updated `app/login/login.tsx`
+- 11/6/2025: Updated `app/contact/page.tsx`
+- 11/6/2025: Updated `app/ui/bootstrap-carousel.tsx`
 
 _Last updated: 2025-11-06_
 
