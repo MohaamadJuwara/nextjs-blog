@@ -1,5 +1,6 @@
+
+
 import type { NextAuthConfig } from 'next-auth';
-import { redirect } from 'next/navigation';
 
 export const authConfig = {
   pages: {
@@ -24,4 +25,4 @@ export const authConfig = {
     },
   },
   providers: [],
-} satisfies NextAuthConfig;
+} as NextAuthConfig;

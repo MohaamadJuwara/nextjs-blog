@@ -10,6 +10,16 @@ const nextConfig = {
   },
   // Skip static optimization for error pages
   output: 'standalone',
+  // Exclude native modules from client-side bundling
+  webpack: (config, { isServer }) => {
+    if (!isServer) {
+      config.resolve.fallback = {
+        ...config.resolve.fallback,
+        bcrypt: false,
+      };
+    }
+    return config;
+  },
   async headers() {
     return [
       {

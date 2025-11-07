@@ -5,7 +5,7 @@ export async function LatestInvoices() {
   const latestInvoices = await fetchLatestInvoices();
   return (
     <div className="flex w-full flex-col md:col-span-4">
-      <h2 className="mb-4 text-xl md:text-2xl">Latest Invoices</h2>
+      <h2 className="mb-4 text-xl md:text-2xl text-gray-900">Latest Invoices</h2>
       <div className="flex grow flex-col justify-between rounded-xl bg-gray-50 p-4">
         {latestInvoices.map((invoice) => (
           <div key={invoice.id} className="bg-white px-6">
@@ -19,22 +19,22 @@ export async function LatestInvoices() {
                   height={32}
                 />
                 <div className="min-w-0">
-                  <p className="truncate text-sm font-semibold md:text-base">
+                  <p className="truncate text-sm font-semibold md:text-base text-gray-900">
                     Invoice #{invoice.id}
                   </p>
-                  <p className="hidden text-sm text-gray-500 sm:block">
+                  <p className="hidden text-sm text-gray-900 sm:block">
                     {invoice.name}
                   </p>
                 </div>
               </div>
-              <p className="truncate text-sm font-medium md:text-base">
+              <p className="truncate text-sm font-medium md:text-base text-gray-900">
                 {invoice.amount}
               </p>
             </div>
           </div>
         ))}
         <div className="flex items-center pb-2 pt-6">
-          <p className="text-sm text-gray-500">Number of {latestInvoices.length} invoices</p>
+          <p className="text-sm text-gray-900">Number of {latestInvoices.length} invoices</p>
         </div>
       </div>
     </div>

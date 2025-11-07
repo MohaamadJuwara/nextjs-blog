@@ -45,6 +45,8 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
     │   │   ├── [id]/
     │   │   │   └── route.ts
     │   │   └── route.ts
+    │   ├── create-user/
+    │   │   └── route.ts
     │   ├── invoices/
     │   │   ├── [id]/
     │   │   │   └── route.ts
@@ -90,7 +92,8 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
     │   ├── posts.ts
     │   └── utils.ts
     ├── login/
-    │   └── login.tsx
+    │   ├── login.tsx
+    │   └── page.tsx
     ├── query/
     │   └── route.ts
     ├── ui/
@@ -130,6 +133,7 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
     ├── actions.ts
     └── database.ts
 └── scripts/
+    ├── create-auth-user.ts
     ├── git-hooks.js
     └── readme-monitor.js
 ```
@@ -147,6 +151,10 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 - `GET()` (exported)
 - `POST()` (exported)
 - `PUT()` (exported)
+
+### app/api/create-user/route.ts
+
+- `POST()` (exported)
 
 ### app/api/invoices/[id]/route.ts
 
@@ -287,6 +295,10 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 - `LoginPage()` (exported)
 
+### app/login/page.tsx
+
+- `LoginPage()` (exported)
+
 ### app/not-found.tsx
 
 - `NotFound()` (exported)
@@ -410,6 +422,7 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 - `createInvoice()` (exported)
 - `updateInvoice()` (exported)
 - `deleteInvoice()` (exported)
+- `authenticate()` (exported)
 - `getSql()` 
 
 ### lib/database.ts
@@ -462,7 +475,7 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 - `@neondatabase/serverless`
 - `@tailwindcss/forms`
 - `autoprefixer`
-- `bcrypt`
+- `bcryptjs`
 - `bootstrap`
 - `clsx`
 - `glob`
@@ -473,6 +486,7 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 - `react`
 - `react-dom`
 - `rimraf`
+- `server-only`
 - `tailwindcss`
 - `typescript`
 - `use-debounce`
@@ -495,6 +509,7 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 - `eslint-config-next`
 - `eslint-plugin-jsx-a11y`
 - `globals`
+- `node-gyp`
 - `typescript`
 
 ## API Documentation
@@ -593,9 +608,6 @@ curl -X PUT http://localhost:3000/api/users/1 \
 
 ### Recent Changes
 
-- 10/29/2025: Updated `scripts/readme-monitor.js`
-- 10/29/2025: Updated `app/api/users/[id]/route.ts`
-- 10/29/2025: Updated `app/api/users/route.ts`
 - 11/3/2025: Updated `app/error.tsx`
 - 11/3/2025: Updated `app/global-error.tsx`
 - 11/3/2025: Updated `app/not-found.tsx`
@@ -603,6 +615,9 @@ curl -X PUT http://localhost:3000/api/users/1 \
 - 11/5/2025: Updated `app/login/login.tsx`
 - 11/6/2025: Updated `app/contact/page.tsx`
 - 11/6/2025: Updated `app/ui/bootstrap-carousel.tsx`
+- 11/7/2025: Updated `app/api/create-user/route.ts`
+- 11/7/2025: Updated `app/login/page.tsx`
+- 11/7/2025: Updated `scripts/create-auth-user.ts`
 
-_Last updated: 2025-11-06_
+_Last updated: 2025-11-07_
 

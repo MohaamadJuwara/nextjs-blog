@@ -6,6 +6,7 @@
   --background: #ffffff;
   --foreground: #171717;
   --card-bg: #f9fafb;
+  --card-white: #ffffff;
   --border-color: #e5e7eb;
   --text-primary: #111827;
   --text-secondary: #374151;
@@ -17,6 +18,7 @@
   --background: #ffffff;
   --foreground: #171717;
   --card-bg: #f9fafb;
+  --card-white: #ffffff;
   --border-color: #e5e7eb;
   --text-primary: #111827;
   --text-secondary: #374151;
@@ -28,6 +30,7 @@
   --background: #0a0a0a;
   --foreground: #ededed;
   --card-bg: #1f2937;
+  --card-white: #1f2937;
   --border-color: #374151;
   --text-primary: #f9fafb;
   --text-secondary: #d1d5db;
@@ -39,6 +42,7 @@
   --background: transparent;
   --foreground: #171717;
   --card-bg: rgba(249, 250, 251, 0.8);
+  --card-white: rgba(255, 255, 255, 0.9);
   --border-color: rgba(229, 231, 235, 0.5);
   --text-primary: #111827;
   --text-secondary: #374151;
@@ -76,6 +80,10 @@ p {
   color: var(--text-muted) !important;
 }
 
+.text-gray-700 {
+  color: var(--text-secondary) !important;
+}
+
 .text-gray-800 {
   color: var(--text-secondary) !important;
 }
@@ -90,7 +98,21 @@ p {
 }
 
 .bg-white {
-  background-color: var(--background) !important;
+  background-color: var(--card-white) !important;
+}
+
+/* Theme-aware borders */
+.border-gray-200 {
+  border-color: var(--border-color) !important;
+}
+
+.border-gray-300 {
+  border-color: var(--border-color) !important;
+}
+
+/* Theme-aware icons */
+svg {
+  color: inherit;
 }
 
 input[type='number'] {
