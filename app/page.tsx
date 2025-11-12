@@ -77,6 +77,7 @@ export default function Page() {
       </nav>
 
       </section>
+      <h1 className="text-2xl font-bold text-center">Welcome to Juwara Solutions</h1>
      
       <div className="mt-4 flex grow flex-col gap-4 md:flex-row">
         

@@ -2,6 +2,17 @@ import { fetchInvoiceById, fetchCustomers } from '../../../../lib/data';
 import Breadcrumbs from '../../../../ui/invoices/breadcrumbs';
 import EditInvoiceForm from '../../../../ui/invoices/edit-form';
 import { notFound } from 'next/navigation';
+import type { Metadata } from 'next';
+
+export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
+  const resolvedParams = await params;
+  const id = resolvedParams.id;
+  
+  return {
+    title: `Edit Invoice ${id}`,
+    description: `Edit invoice ${id}`,
+  };
+}
 
 export const dynamic = 'force-dynamic';
 

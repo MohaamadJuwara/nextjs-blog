@@ -6,7 +6,7 @@ import { PowerIcon } from '@heroicons/react/24/outline';
 import '../globals.css';
 import { ClientThemeToggle } from '../ui/client-theme-toggle';
 import { signOut } from '../../auth';
-
+import type { Metadata } from 'next';
 export const experimental_ppr = true;
 export default function Layout({ children }: { children: ReactNode }) {
   return (

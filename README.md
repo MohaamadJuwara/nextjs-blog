@@ -79,8 +79,10 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
     │   │   │   └── edit/
     │   │   │   │   └── page.tsx
     │   │   ├── create/
+    │   │   │   ├── layout.tsx
     │   │   │   └── page.tsx
     │   │   ├── invoices-table.tsx
+    │   │   ├── layout.tsx
     │   │   └── page.tsx
     │   ├── products/
     │   │   └── page.tsx
@@ -224,8 +226,13 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 ### app/dashboard/invoices/[id]/edit/page.tsx
 
+- `generateMetadata()` (exported)
 - `Page()` (exported)
 - `dynamic()` (exported)
+
+### app/dashboard/invoices/create/layout.tsx
+
+- `CreateInvoiceLayout()` (exported)
 
 ### app/dashboard/invoices/create/page.tsx
 
@@ -235,6 +242,10 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 ### app/dashboard/invoices/invoices-table.tsx
 
 - `InvoicesTableWrapper()` (exported)
+
+### app/dashboard/invoices/layout.tsx
+
+- `InvoicesLayout()` (exported)
 
 ### app/dashboard/invoices/page.tsx
 
@@ -608,8 +619,6 @@ curl -X PUT http://localhost:3000/api/users/1 \
 
 ### Recent Changes
 
-- 11/3/2025: Updated `app/error.tsx`
-- 11/3/2025: Updated `app/global-error.tsx`
 - 11/3/2025: Updated `app/not-found.tsx`
 - 11/3/2025: Updated `app/ui/like-button.tsx`
 - 11/5/2025: Updated `app/login/login.tsx`
@@ -618,6 +627,8 @@ curl -X PUT http://localhost:3000/api/users/1 \
 - 11/7/2025: Updated `app/api/create-user/route.ts`
 - 11/7/2025: Updated `app/login/page.tsx`
 - 11/7/2025: Updated `scripts/create-auth-user.ts`
+- 11/12/2025: Updated `app/dashboard/invoices/create/layout.tsx`
+- 11/12/2025: Updated `app/dashboard/invoices/layout.tsx`
 
-_Last updated: 2025-11-10_
+_Last updated: 2025-11-12_
 

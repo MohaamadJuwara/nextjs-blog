@@ -15,6 +15,7 @@ export default function InvoicesPage() {
   const [query, setQuery] = useState('');
   const currentPage = 1;
   
+  
   function handleSearch(term: string) {
     setQuery(term);
   }

@@ -2,6 +2,12 @@ import { Suspense } from 'react';
 import { CardSkeleton } from '../../ui/skeletons';
 import { Card } from '../../ui/dashboard/cards';
 import { UserGroupIcon, UserPlusIcon, CurrencyDollarIcon } from '@heroicons/react/24/outline';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Customers',
+  description: 'Customers',
+};
 
 export default function CustomersPage() {
   return (

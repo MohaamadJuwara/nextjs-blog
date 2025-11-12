@@ -1,6 +1,7 @@
 import Form from '../../../ui/invoices/create-form';
 import { fetchCustomers } from '../../../lib/data';
 import Breadcrumbs from '../../../ui/invoices/breadcrumbs';
+import { UserGroupIcon, UserPlusIcon, CurrencyDollarIcon } from '@heroicons/react/24/outline';
 
 export const dynamic = 'force-dynamic';
     
