@@ -133,7 +133,8 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
     └── page.tsx
 ├── lib/
     ├── actions.ts
-    └── database.ts
+    ├── database.ts
+    └── posts.js
 └── scripts/
     ├── create-auth-user.ts
     ├── git-hooks.js
@@ -454,6 +455,10 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 - `deleteUser()` (exported)
 - `getDatabaseConnection()` 
 
+### lib/posts.js
+
+- `getSortedPostsData()` (exported)
+
 ### scripts/git-hooks.js
 
 - `installHooks()` 
@@ -489,6 +494,7 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 - `bootstrap`
 - `clsx`
 - `glob`
+- `gray-matter`
 - `next`
 - `next-auth`
 - `postgres`
@@ -621,7 +627,6 @@ curl -X PUT http://localhost:3000/api/users/1 \
 
 ### Recent Changes
 
-- 11/3/2025: Updated `app/not-found.tsx`
 - 11/3/2025: Updated `app/ui/like-button.tsx`
 - 11/5/2025: Updated `app/login/login.tsx`
 - 11/6/2025: Updated `app/contact/page.tsx`
@@ -631,6 +636,7 @@ curl -X PUT http://localhost:3000/api/users/1 \
 - 11/7/2025: Updated `scripts/create-auth-user.ts`
 - 11/12/2025: Updated `app/dashboard/invoices/create/layout.tsx`
 - 11/12/2025: Updated `app/dashboard/invoices/layout.tsx`
+- 11/13/2025: Updated `lib/posts.js`
 
 _Last updated: 2025-11-13_
 

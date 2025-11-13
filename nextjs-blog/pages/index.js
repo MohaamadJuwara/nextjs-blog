@@ -3,17 +3,41 @@ import utilStyles from '../styles/utils.module.css';
 import Image from 'next/image';
 import Head from 'next/head';
 import { siteTitle } from '../components/layout';
+import { getSortedPostsData } from '../lib/posts';
+import Link from 'next/link';
+
 const name = 'Juwara Solutions';
-export default function Home() {
+export async function getStaticProps() {
+  const allPostsData = getSortedPostsData();
+  return {
+    props: {
+      allPostsData,
+    },
+  };
+}
+
+export default function Home({ allPostsData }) {
   return (
     <Layout home>
-      <Head>
-        <title>{siteTitle}</title>
-      </Head>
-      <Image src="/images/solutionJ.png" alt={name} height={144} width={144}  className={utilStyles.borderCircle }/>
-      <section className={utilStyles.headingMd}>
-        <p>Hello, I'm Juwara Solutions. I'm a software development company that provides software development services to businesses.</p>
-      </section>
+     <section className={`${utilStyles.headingMd} ${utilStyles.padding1px}`}>
+        <Image src="/images/solutionJ.png" alt={name} height={144} width={144}  className={utilStyles.borderCircle }/>
+        <h1 className={utilStyles.headingXl}>{name}</h1>
+        <section className={utilStyles.headingMd}>
+          <h2 className={utilStyles.headingLg}>Blog</h2>
+          <ul className={utilStyles.list}>
+            {allPostsData.map(({ id, date, title }) => (
+              <li className={utilStyles.listItem} key={id}>
+                <Link href={`/blog/${id}`}>{title}</Link>
+                <br />
+                <small className={utilStyles.lightText}>
+                  <Date dateString={date} />
+                </small>
+              </li>
+            ))}
+          </ul>
+        </section>
+     </section>
     </Layout>
   );
 }
+ 
