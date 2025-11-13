@@ -485,20 +485,17 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 - `@heroicons/react`
 - `@neondatabase/serverless`
 - `@tailwindcss/forms`
-- `autoprefixer`
 - `bcryptjs`
 - `bootstrap`
 - `clsx`
 - `glob`
 - `next`
 - `next-auth`
-- `postcss`
 - `postgres`
 - `react`
 - `react-dom`
 - `rimraf`
 - `server-only`
-- `tailwindcss`
 - `typescript`
 - `use-debounce`
 - `zod`
@@ -507,6 +504,7 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 - `@eslint/compat`
 - `@eslint/eslintrc`
+- `@tailwindcss/postcss`
 - `@types/bcrypt`
 - `@types/bootstrap`
 - `@types/css-modules`
@@ -515,12 +513,16 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 - `@types/react-dom`
 - `@typescript-eslint/eslint-plugin`
 - `@typescript-eslint/parser`
+- `autoprefixer`
 - `chokidar`
 - `eslint`
 - `eslint-config-next`
 - `eslint-plugin-jsx-a11y`
 - `globals`
 - `node-gyp`
+- `postcss`
+- `sass`
+- `tailwindcss`
 - `typescript`
 
 ## API Documentation
@@ -630,5 +632,5 @@ curl -X PUT http://localhost:3000/api/users/1 \
 - 11/12/2025: Updated `app/dashboard/invoices/create/layout.tsx`
 - 11/12/2025: Updated `app/dashboard/invoices/layout.tsx`
 
-_Last updated: 2025-11-12_
+_Last updated: 2025-11-13_
 
