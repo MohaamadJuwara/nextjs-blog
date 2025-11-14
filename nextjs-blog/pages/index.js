@@ -4,6 +4,9 @@ import Image from 'next/image';
 import Head from 'next/head';
 import { siteTitle } from '../components/layout';
 import Link from 'next/link';
+import Date from '../components/date';
+
+
 
 const name = 'Juwara Solutions';
 export async function getStaticProps() {
