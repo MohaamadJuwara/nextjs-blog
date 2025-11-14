@@ -1,11 +1,8 @@
 ---
-title: 'Two Forms of Pre-rendering'
+name: 'Juwara Solution'
+title: 'Website & Application Builder for Businesses, Individuals, and Organizations'
+description: 'We design and develop modern, reliable, and user-friendly websites and applications that help businesses, individuals, and organizations grow. I focus on creating scalable digital solutions tailored to each client’s needs, ensuring speed, functionality, and a seamless user experience.'
 date: '2020-01-01'
 ---
  
-Next.js has two forms of pre-rendering: **Static Generation** and **Server-side Rendering**. The difference is in **when** it generates the HTML for a page.
- 
-- **Static Generation** is the pre-rendering method that generates the HTML at **build time**. The pre-rendered HTML is then _reused_ on each request.
-- **Server-side Rendering** is the pre-rendering method that generates the HTML on **each request**.
- 
-Importantly, Next.js lets you **choose** which pre-rendering form to use for each page. You can create a "hybrid" Next.js app by using Static Generation for most pages and using Server-side Rendering for others.
+We build modern websites and applications for businesses, individuals, and organizations. My focus is on creating smart, reliable, and user-friendly digital solutions that help my clients grow, automate their workflows, and improve their online presence.

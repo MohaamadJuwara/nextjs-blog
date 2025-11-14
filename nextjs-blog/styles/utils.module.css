@@ -50,3 +50,21 @@
   .lightText {
     color: #666;
   }
+
+  .postContent {
+    margin-top: 2rem;
+  }
+
+  .postContent p {
+    margin: 1rem 0;
+    line-height: 1.6;
+  }
+
+  .subtitle {
+    font-size: 1.5rem;
+    line-height: 1.4;
+    font-weight: 600;
+    color: #666;
+    margin: 0.5rem 0 1.5rem 0;
+    font-style: italic;
+  }

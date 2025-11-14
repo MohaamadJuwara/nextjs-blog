@@ -3,11 +3,11 @@ import utilStyles from '../styles/utils.module.css';
 import Image from 'next/image';
 import Head from 'next/head';
 import { siteTitle } from '../components/layout';
-import { getSortedPostsData } from '../lib/posts';
 import Link from 'next/link';
 
 const name = 'Juwara Solutions';
 export async function getStaticProps() {
+  const { getSortedPostsData } = await import('../lib/posts');
   const allPostsData = getSortedPostsData();
   return {
     props: {

@@ -493,6 +493,7 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 - `bcryptjs`
 - `bootstrap`
 - `clsx`
+- `date-fns`
 - `glob`
 - `gray-matter`
 - `next`
@@ -500,6 +501,8 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 - `postgres`
 - `react`
 - `react-dom`
+- `remark`
+- `remark-html`
 - `rimraf`
 - `server-only`
 - `typescript`
@@ -638,5 +641,5 @@ curl -X PUT http://localhost:3000/api/users/1 \
 - 11/12/2025: Updated `app/dashboard/invoices/layout.tsx`
 - 11/13/2025: Updated `lib/posts.js`
 
-_Last updated: 2025-11-13_
+_Last updated: 2025-11-14_
 
