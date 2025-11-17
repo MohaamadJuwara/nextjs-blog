@@ -505,6 +505,7 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 - `remark-html`
 - `rimraf`
 - `server-only`
+- `swr`
 - `typescript`
 - `use-debounce`
 - `zod`
@@ -641,5 +642,5 @@ curl -X PUT http://localhost:3000/api/users/1 \
 - 11/12/2025: Updated `app/dashboard/invoices/layout.tsx`
 - 11/13/2025: Updated `lib/posts.js`
 
-_Last updated: 2025-11-14_
+_Last updated: 2025-11-17_
 
